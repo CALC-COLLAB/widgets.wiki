@@ -11,8 +11,8 @@ This overview page lists give general tips and guidance for how to sequence data
 * Please avoid using tables and use headers & sub-headers for nesting information.  This is to maximise speed of general users being able to contribute to wiki pages using the generic markdown formatting header shown in Git
 
 # Scope 1 & 2 Emissions Calcs General Guidance
-The following are some top tips for performing base emissions calcs in visual data flow tools.  Tips are listed in the following format: 
-1. Suggested Tip
+The following are some top tips for performing base emissions calcs in visual data flow tools.  Tips are presented in the following format: 
+1. **Suggested Tip**
   * Why?
   * Alternative Approaches
 
@@ -24,3 +24,7 @@ The following are some top tips for performing base emissions calcs in visual da
 2. **Arrange input data tables by time interval and maybe also function**.  For instance all time series data needed for calculations, which are the same time interval, are best to stay together in the same table.  Manual data overrides that have manually entered time intervals can stay together in the same table and any constants, such as emissions factors, can stay together in the same table.  Some of these tables could be split by function but usually there is a way to combine them.
 * The strengths of visual data flow tools links to the way they can handle many tables of data moving through flows in series or parallel.  They are not as good as excel/google sheets at vlookups/hlookups across tables.  Therefor if the data is not arranged together it is more cumbersome, needing more steps, to performance calculations & operations.  The flip-side limitation to combining all data into one table is that rows are typically determined by the time series data intervals in Scope 1 & 2 calculations.  It get's messy when trying to load all data into one table upfront.
 * A potential alternative to this suggested approach is to break the data flow into sections and introduce new data (tables) as new operations take place.  This can be good for making it clear what data operations are taking place, however the downside is a more cluttered visual data flow.
+
+3. **Try to combine engineering calculations into as few nodes / widgets as possible**.  Typical engineering calculations for Scope 1 & 2 emissions include Units of Measure (UOM) conversion, fuel characteristics calculations (eg density, emissions factors), flow meter corrections from assumed conditions and emissions calculations.
+* Keeping the important, auditable calculations together speeds up internal and external audit checks and makes the traceability of the data flows very concise.  In Knime and Dataiku there are now calculation functions that allow for sequential math & string operations to be done in one node (**in Knime this is the 'Expression' node**), which means many columns or sheets in an excel file can be combined into one small node.  This is powerful for simplifying a visual data flow appearance, leaving more visual space for more complex or parallel analysis.
+* It probably doesn't make sense to pile all calculations into one node as then the scrolling and navigation inside that node can be cumbersome.....so some level of partitioning calculations nodes by similarity could make sense. 
