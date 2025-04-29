@@ -1,1 +1,22 @@
-# Scope 1 & 2 Calcs General Guidance
+# Scope 1 & 2 Emissions Calcs Introduction
+Visual data flow tools (eg KNIME, Dataiku, Alteryx, Apache Hop) have good compatibility with emissions calculations for several reasons including
+* Easy connectivity to internal and external data sources
+* Clear calculation traceability
+* All in one interface where lots of calculations can be stored in one place (de-siloed)
+* Blend of automation and manual control is well suited to high quality and complex calculations
+
+This overview page lists give general tips and guidance for how to sequence data operations to get the most from your emissions data in visual data flows.
+
+# General wiki guidance
+* Please avoid using tables and use headers & sub-headers for nesting information.  This is to maximise speed of general users being able to contribute to wiki pages using the generic markdown formatting header shown in Git
+
+# Scope 1 & 2 Emissions Calcs General Guidance
+The following are some top tips for performing base emissions calcs in visual data flow tools.  Tips are listed in the following format: 
+1. Suggested Tip
+  * Why?
+  * Alternative Approaches
+
+1. **Keep primary consumption data in fine resolution, such as on hourly basis**, and don't aggregate/average them until the end of your calculations
+  * This allows for generating rich & trendable energy, corrected plant measurement and carbon data that are an excellent foundation for other business line analysis.  For example accurate hourly energy calculations could be used by operations, financial analysts, data scientists and ESG teams are easily published from visual data flow tools.  This is particularly important for use of emissions data in Product Carbon Footprint (PCF) calculations which require splitting emissions data based on production intervals not regular time intervals.
+  * Alternative approaches, which perhaps work for simpler, less production focused organisations is to aggregate all inputs ahead of calculations to the same time period (eg monthly, quarterly or annual data).  This typically leads to more pre-processing of data which means data flows are simpler but produce less granular data for export.
+2. 
