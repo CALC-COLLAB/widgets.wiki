@@ -25,3 +25,17 @@ The following guidance is for the next step of bringing that data into your visu
 
 ### Work to be done
 * Setup automated organisation MFA (via JDBC driver or OAuth?)
+
+# Data Ingestion Source 2 - Microsoft Azure Synapse (SQL)
+## Synapse general notes
+Synapse is the MS Azure data warehouse, is SQL based and also links to MS Azure Lakehouses.  This guidance likely needs to be split up to accomodate nuance between different Azure data stores but serves as a useful starting point for ingesting organised Azure data sets, like calculation data that would typically live in a data warehouse.
+
+## KNIME guidance
+
+### Work to be done
+* To import synapse data the JDBC driver for microsoft needs to be installed in the KNIME instance being run
+  * Navigate to the extensions menu, filter = driver
+* Knime documentation links 
+  * [Connecting to MS SQL Pools](https://docs.knime.com/latest/db_extension_guide/index.html#connecting_to_ms_sql_pools)
+  * [DB Plugin](https://docs.knime.com/latest/db_extension_guide/index.html#db_plugin)
+
