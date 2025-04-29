@@ -16,7 +16,10 @@ The following are some top tips for performing base emissions calcs in visual da
   * Why?
   * Alternative Approaches
 
+
 1. **Keep primary consumption data in fine resolution, such as on hourly basis**, and don't aggregate/average them until the end of your calculations
-  * This allows for generating rich & trendable energy, corrected plant measurement and carbon data that are an excellent foundation for other business line analysis.  For example accurate hourly energy calculations could be used by operations, financial analysts, data scientists and ESG teams are easily published from visual data flow tools.  This is particularly important for use of emissions data in Product Carbon Footprint (PCF) calculations which require splitting emissions data based on production intervals not regular time intervals.
-  * Alternative approaches, which perhaps work for simpler, less production focused organisations is to aggregate all inputs ahead of calculations to the same time period (eg monthly, quarterly or annual data).  This typically leads to more pre-processing of data which means data flows are simpler but produce less granular data for export.
-2. 
+* This allows for generating rich & trendable energy, corrected plant measurement and carbon data that are an excellent foundation for other business line analysis.  For example accurate hourly energy calculations could be used by operations, financial analysts, data scientists and ESG teams are easily published from visual data flow tools.  This is particularly important for use of emissions data in Product Carbon Footprint (PCF) calculations which require splitting emissions data based on production intervals not regular time intervals.
+* Alternative approaches, which perhaps work for simpler, less production focused organisations is to aggregate all inputs ahead of calculations to the same time period (eg monthly, quarterly or annual data).  This typically leads to more pre-processing of data which means data flows are simpler but produce less granular data for export.
+
+2. **Arrange input data tables by time interval and maybe also function**.  For instance all time series data needed for calculations, which are the same time interval, are best to stay together in the same table.  Manual data overrides that have manually entered time intervals can stay together in the same table and any constants, such as emissions factors, can stay together in the same table.  Some of these tables could be split by function but usually there is a way to combine them.
+* 
