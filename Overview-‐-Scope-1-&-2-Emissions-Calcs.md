@@ -33,11 +33,6 @@ The following are some top tips for performing base emissions calcs in visual da
 * This allows for simplifying or event eliminating additional documentation needed for the Scope 1&2 calculation work process.  The following image and copied text gives an example of leaving calculation background in a particular calculation box.
 * Alternative approach could be to leave a link in the calculation boxes out to a central documentation library in your organisation which is similarly elegant and probably more work.
 Example calculation text from Knime calculation box where # precedes a comment:
-[# Plant fuel density based on normalised mol composition
-# Densities from eng toolbox (mixture of NTP/STP but used as demo) https://www.engineeringtoolbox.com/gas-density-d_158.html
-# (MW; kg/m3) C1 (16.043;0.717) C2 (30.07 / 1.264) C3 (44.09 / 1.882) C4 (58.1/2.5) H2 (2.016 / 0.0899)
-# Normally would include normalisation of compositions however data is already normalised
-$["xi83001_plant_fuel_C1 [frac mol]"]*0.717+$["xi83002_plant_fuel_C2 [frac mol]"]*1.264+$["xi83003_plant_fuel_C3 [frac mol]"]*1.882+$["xi83004_plant_fuel_C4 [frac mol]"]*2.5+$["xi83006_plant_fuel_h2 [frac mol]"]*.0899]: #
 
 ![image](https://github.com/user-attachments/assets/5040b461-88ba-472d-a0fd-28094de5fd94)
 
