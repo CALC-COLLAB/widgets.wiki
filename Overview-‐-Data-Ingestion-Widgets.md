@@ -19,7 +19,7 @@ The following guidance is for the next step of bringing that data into your visu
 ** Use the account URL but remove the 'snowflakecomputing.com' as this is appended anyway
 ** Make sure you enter the warehouse, not the database name in 'Virtual warehouse'
 * 'Default access control role' considerations
-** In Snowflake you can create a user, set default control access and password, which can then be used for all KNIME workflows.  
+* * In Snowflake you can create a user, set default control access and password, which can then be used for all KNIME workflows.  
 ** Make sure this user is assigned a role which has appropriate privileges set on the data to be exposed.  Eg by default PUBLIC is given at least USAGE privileges
 * Note that connection doesn't seem to work if user doesn't have MFA and post Snowflake hacks probably need user to have MFA 
 
